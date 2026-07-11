@@ -1,0 +1,114 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:6095108083380107411",
+      "lastPropertyId": "4:2852129733553360372",
+      "name": "DocumentChunk",
+      "properties": [
+        {
+          "id": "1:4528103336924614294",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:7359432144831331562",
+          "name": "fileName",
+          "type": 9
+        },
+        {
+          "id": "3:3200842291014117511",
+          "name": "text",
+          "type": 9
+        },
+        {
+          "id": "4:2852129733553360372",
+          "name": "embedding",
+          "indexId": "1:6160058850137049034",
+          "type": 28,
+          "flags": 8
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:6676455138846152578",
+      "lastPropertyId": "5:8627348093879897280",
+      "name": "ChatMessageEntity",
+      "properties": [
+        {
+          "id": "1:3718133395046620225",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:290991998748219071",
+          "name": "sessionId",
+          "indexId": "2:5008143101696847237",
+          "type": 6,
+          "flags": 8
+        },
+        {
+          "id": "3:7377660831273864637",
+          "name": "text",
+          "type": 9
+        },
+        {
+          "id": "4:9031955231454938244",
+          "name": "isUser",
+          "type": 1
+        },
+        {
+          "id": "5:8627348093879897280",
+          "name": "timestamp",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:637667062173258510",
+      "lastPropertyId": "4:3847486983039783192",
+      "name": "ChatSession",
+      "properties": [
+        {
+          "id": "1:7451706441997812092",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:274091127344396408",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:3885730498144304907",
+          "name": "mode",
+          "type": 9
+        },
+        {
+          "id": "4:3847486983039783192",
+          "name": "createdAt",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "3:637667062173258510",
+  "lastIndexId": "2:5008143101696847237",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
